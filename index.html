@@ -1117,6 +1117,7 @@
     }
 
     .pub-link:hover { background: var(--accent); color: white; }
+    .pub-actions { display: flex; gap: 8px; flex-shrink: 0; }
 
     .pub-journal-img {
       width: 60px;
@@ -1613,6 +1614,8 @@
     }
 
     .pub-hidden { display: none; }
+    .news-collapsed .news-extra { display: none; }
+    .talks-collapsed .talk-extra { display: none; }
   </style>
 </head>
 <body>
@@ -1629,6 +1632,7 @@
         <li><a href="#team">Team</a></li>
         <li><a href="#publications">Publications</a></li>
         <li><a href="#news">News</a></li>
+        <li><a href="#talks">Talks</a></li>
         <li><a href="#awards">Awards</a></li>
         <li><a href="#collaborations">Collaborations</a></li>
         <li><a href="#join">Join Us</a></li>
@@ -1736,22 +1740,22 @@
       <div class="press-strip-title">Featured In</div>
       <div class="press-logos">
         <a href="https://www.nytimes.com/2025/03/17/science/chatgpt-digital-therapists-anxiety.html" target="_blank" title="The New York Times">
-          <img src="https://campuspress.yale.edu/zivbenzion/files/2025/04/NYT.png" alt="The New York Times">
+          <img src="pictures/cp/2025-04-NYT.png" alt="The New York Times">
         </a>
         <a href="https://fortune.com/2025/03/09/openai-chatgpt-anxiety-mindfulness-mental-health-intervention/" target="_blank" title="Fortune">
-          <img src="https://campuspress.yale.edu/zivbenzion/files/2025/04/Fortune.png" alt="Fortune">
+          <img src="pictures/cp/2025-04-Fortune.png" alt="Fortune">
         </a>
         <a href="https://techcrunch.com/2025/08/25/ai-sycophancy-isnt-just-a-quirk-experts-consider-it-a-dark-pattern-to-turn-users-into-profit/" target="_blank" title="TechCrunch">
-          <img src="https://campuspress.yale.edu/zivbenzion/files/2025/09/TechCrunch.png" alt="TechCrunch">
+          <img src="pictures/cp/2025-09-TechCrunch.png" alt="TechCrunch">
         </a>
         <a href="https://www.marketplace.org/shows/marketplace-tech/ai-chatbots-mimic-human-anxiety-study-finds/" target="_blank" title="NPR Marketplace">
-          <img src="https://campuspress.yale.edu/zivbenzion/files/2025/04/Marketplace.png" alt="NPR Marketplace">
+          <img src="pictures/cp/2025-04-Marketplace.png" alt="NPR Marketplace">
         </a>
         <a href="https://news.yale.edu/2025/03/10/machine-learning-model-predicts-ptsd-symptom-severity-over-time" target="_blank" title="Yale News">
-          <img src="https://campuspress.yale.edu/zivbenzion/files/2025/04/YaleNews.png" alt="Yale News">
+          <img src="pictures/cp/2025-04-YaleNews.png" alt="Yale News">
         </a>
         <a href="https://www.jpost.com/health-and-wellness/mind-and-spirit/article-849993" target="_blank" title="The Jerusalem Post">
-          <img src="https://campuspress.yale.edu/zivbenzion/files/2025/04/JP.png" alt="The Jerusalem Post">
+          <img src="pictures/cp/2025-04-JP.png" alt="The Jerusalem Post">
         </a>
       </div>
     </div>
@@ -1846,7 +1850,7 @@
           <h3>Dr. Ziv Ben-Zion, PhD</h3>
           <div class="pi-role">Principal Investigator | Clinical Neuroscientist</div>
           <p>Assistant Professor, School of Public Health, University of Haifa. Adjunct Assistant Professor, <a href="https://medicine.yale.edu/profile/ziv-ben-zion/" target="_blank" style="color:inherit;text-decoration:underline dotted;">Yale School of Medicine</a>. Research focuses on stress vulnerability, PTSD, and resilience using neuroimaging, computational psychiatry, and AI.</p>
-          <a href="https://campuspress.yale.edu/zivbenzion/" target="_blank" style="color:var(--accent); font-size:0.88rem; font-weight:600; text-decoration:none;">Full bio &amp; CV <i class="ri-arrow-right-line"></i></a>
+          <a href="pdfs/Ziv-Ben-Zion-CV.pdf" target="_blank" style="color:var(--accent); font-size:0.88rem; font-weight:600; text-decoration:none;">Full CV (PDF) <i class="ri-arrow-right-line"></i></a>
           <div class="pi-links">
             <a href="https://campuspress.yale.edu/zivbenzion/" target="_blank" title="Personal Website"><i class="ri-global-line"></i></a>
             <a href="https://hw.haifa.ac.il/staff/%D7%91%D7%9F-%D7%A6%D7%99%D7%95%D7%9F-%D7%96%D7%99%D7%95/" target="_blank" title="University of Haifa"><i class="ri-building-2-line"></i></a>
@@ -1978,7 +1982,7 @@
         </div>
 
         <div class="pub-card fade-in" data-year="2026" data-first="true">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/BP-CNNI.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-BP-CNNI.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Trial-by-Trial Connectivity Reveals Selective Safety-Learning Alterations in Posttraumatic Stress Disorder</h4>
             <div class="pub-meta">
@@ -2022,7 +2026,10 @@
               <span class="pub-journal">Computers in Human Behavior: Artificial Humans</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1016/j.chbah.2026.100376" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Ben-Zion-CHBAH-2026.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1016/j.chbah.2026.100376" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2026" data-first="true">
@@ -2037,7 +2044,7 @@
         </div>
 
         <div class="pub-card fade-in" data-year="2026" data-first="true">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2025/07/Capture.png" alt="Nature">
+          <img class="pub-journal-img" src="pictures/cp/2025-07-Capture.png" alt="Nature">
           <div>
             <h4>AI Can Cause Harm: Safeguards Must Catch Up</h4>
             <div class="pub-meta">
@@ -2045,7 +2052,10 @@
               <span class="pub-journal">Nature</span><span class="pub-if">IF 55.4</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1038/d41586-026-02109-z" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Ben-Zion-Nature-2026.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1038/d41586-026-02109-z" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2026" data-first="true">
@@ -2057,11 +2067,14 @@
               <span class="pub-journal">npj Artificial Intelligence</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1038/s44387-026-00122-1" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Ben-Zion-npj-AI-2026.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1038/s44387-026-00122-1" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2026">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2024/12/Frontiers-Psychiatry.jpg" alt="Frontiers in Psychiatry">
+          <img class="pub-journal-img" src="pictures/cp/2024-12-Frontiers-Psychiatry.jpg" alt="Frontiers in Psychiatry">
           <div>
             <h4>Relationship Between Rumination and Symptoms of PTSD: A Cross-Sectional Network Analysis</h4>
             <div class="pub-meta">
@@ -2069,13 +2082,16 @@
               <span class="pub-journal">Frontiers in Psychiatry</span><span class="pub-if">IF 3.9</span>
             </div>
           </div>
-          <a href="https://doi.org/10.3389/fpsyt.2026.1786768" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Rumination-PTSD-Symptoms-2026.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.3389/fpsyt.2026.1786768" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-year fade-in">2025</div>
 
         <div class="pub-card fade-in" data-year="2025" data-first="true">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2025/11/cover.tif_.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2025-11-cover.tif_.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Dissecting Fear and Emotional Pain in PTSD: From Symptom Networks to Neural Signatures</h4>
             <div class="pub-meta">
@@ -2083,11 +2099,14 @@
               <span class="pub-journal">Biological Psychiatry</span><span class="pub-if">IF 10.4</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1016/j.biopsych.2025.11.016" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Fear-vs.-Emotional-Pain-Subtyping-2025.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1016/j.biopsych.2025.11.016" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2025">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/EJPT.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-EJPT.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Psychedelics and Collective Trauma: Multisystemic Resilience and Recovery Pathways Among Nova Festival Survivors</h4>
             <div class="pub-meta">
@@ -2095,11 +2114,14 @@
               <span class="pub-journal">European Journal of Psychotraumatology</span><span class="pub-if">IF 4.9</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1080/20008066.2025.2582303" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Psychedelics-Collective-Trauma-2025.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1080/20008066.2025.2582303" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2025" data-first="true">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2025/07/Capture.png" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2025-07-Capture.png" alt="" aria-hidden="true">
           <div>
             <h4>Why We Need Mandatory Safeguards for Emotionally Responsive AI</h4>
             <div class="pub-meta">
@@ -2107,11 +2129,14 @@
               <span class="pub-journal">Nature</span><span class="pub-if">IF 55.4</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1038/d41586-025-02031-w" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Ben-Zion-Nature-2025.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1038/d41586-025-02031-w" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2025">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2025/07/psychological_medicine.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2025-07-psychological_medicine.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Brain Network Dynamics Following Induced Acute Stress: A Neural Marker of Psychological Vulnerability</h4>
             <div class="pub-meta">
@@ -2119,7 +2144,10 @@
               <span class="pub-journal">Psychological Medicine</span><span class="pub-if">IF 6.5</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1017/S0033291725100913" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Brain-Network-Dynamics-after-Stress-2025.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1017/S0033291725100913" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2025" data-first="true">
@@ -2131,7 +2159,10 @@
               <span class="pub-journal">npj Digital Medicine</span><span class="pub-if">IF 15.2</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1038/s41746-025-01512-6" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Chat-GPT-to-Therapy-2025.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1038/s41746-025-01512-6" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2025" data-first="true">
@@ -2143,11 +2174,14 @@
               <span class="pub-journal">JAMA Network Open</span><span class="pub-if">IF 11.0</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1001/jamanetworkopen.2025.0331" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/CPM-PTSD-2025.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1001/jamanetworkopen.2025.0331" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2025" data-first="true">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2024/06/AR-Psychology.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2024-06-AR-Psychology.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Representation of Anticipated Rewards and Punishments in the Human Brain</h4>
             <div class="pub-meta">
@@ -2155,13 +2189,16 @@
               <span class="pub-journal">Annual Review of Psychology</span><span class="pub-if">IF 27.9</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1146/annurev-psych-022324-042614" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Review-Reward-Punishment-in-the-Brain-2024.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1146/annurev-psych-022324-042614" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-year fade-in">2024</div>
 
         <div class="pub-card fade-in" data-year="2024">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/Molecular_Psychiatry.gif" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-Molecular_Psychiatry.gif" alt="" aria-hidden="true">
           <div>
             <h4>Neuroimaging of PTSD in Adults and Youth: Progress Over the Last Decade</h4>
             <div class="pub-meta">
@@ -2169,11 +2206,14 @@
               <span class="pub-journal">Molecular Psychiatry</span><span class="pub-if">IF 11.1</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1038/s41380-024-02558-w" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Review-PTSD-Neuroimaging-2024.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1038/s41380-024-02558-w" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2024" data-first="true">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/BP-CNNI.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-BP-CNNI.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Structural Neuroimaging of Hippocampus and Amygdala Subregions in PTSD: A Scoping Review</h4>
             <div class="pub-meta">
@@ -2181,7 +2221,10 @@
               <span class="pub-journal">Biological Psychiatry: Global Open Science</span><span class="pub-if">IF 4.0</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1016/j.bpsgos.2023.07.001" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Scoping-Review-Subregions-2023.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1016/j.bpsgos.2023.07.001" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2024">
@@ -2193,14 +2236,17 @@
               <span class="pub-journal">JAMA Network Open</span><span class="pub-if">IF 10.5</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1001/jamanetworkopen.2024.6813" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Emotionality-Paradox-in-PTSD-2024.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1001/jamanetworkopen.2024.6813" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <!-- Hidden publications (shown on click) -->
         <div class="pub-hidden" id="morePubs">
 
         <div class="pub-card fade-in" data-year="2024">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/BP-CNNI.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-BP-CNNI.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Greater Early Post-Trauma Activation in Right Inferior Frontal Gyrus Predicts Recovery from PTSD</h4>
             <div class="pub-meta">
@@ -2208,11 +2254,14 @@
               <span class="pub-journal">Biological Psychiatry: CNNI</span><span class="pub-if">IF 6.1</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1016/j.bpsc.2023.07.002" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/SEAT-Manuscript-2023.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1016/j.bpsc.2023.07.002" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2024">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2024/08/Psy-Research-Neuro.jpeg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2024-08-Psy-Research-Neuro.jpeg" alt="" aria-hidden="true">
           <div>
             <h4>Post-Treatment Alterations in White Matter Integrity in PTSD</h4>
             <div class="pub-meta">
@@ -2220,11 +2269,14 @@
               <span class="pub-journal">Psychiatry Research: Neuroimaging</span><span class="pub-if">IF 2.2</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1016/j.pscychresns.2024.111864" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/White-Matter-Intergrity-in-2024.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1016/j.pscychresns.2024.111864" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2024">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/JPR.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-JPR.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Unraveling PTSD: Symptom Cluster Change During and 1 Year After Veterans' Residential Treatment</h4>
             <div class="pub-meta">
@@ -2232,11 +2284,14 @@
               <span class="pub-journal">Psychological Trauma</span><span class="pub-if">IF 5.6</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1037/tra0001734" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Symptom-Cluster-Change-2024.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1037/tra0001734" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2024">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/10/Psychopharmacology.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-10-Psychopharmacology.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Effects of a Dissociative Drug on Fronto-Limbic Resting-State Functional Connectivity in PTSD</h4>
             <div class="pub-meta">
@@ -2244,11 +2299,14 @@
               <span class="pub-journal">Psychopharmacology</span><span class="pub-if">IF 3.6</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1007/s00213-023-06479-4" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Ketamine-Induced-Dissociation-2023.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1007/s00213-023-06479-4" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2024">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2024/08/Neuroinformatics.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2024-08-Neuroinformatics.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Interdisciplinary and Collaborative Training in Neuroscience: Insights from the Human Brain Project</h4>
             <div class="pub-meta">
@@ -2256,13 +2314,16 @@
               <span class="pub-journal">Neuroinformatics</span><span class="pub-if">IF 3.3</span>
             </div>
           </div>
-          <a href="#" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/HBP-Education-Programme-2024.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1007/s12021-024-09682-6" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-year fade-in">2023</div>
 
         <div class="pub-card fade-in" data-year="2023" data-first="true">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/AJP.png" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-AJP.png" alt="" aria-hidden="true">
           <div>
             <h4>Are We There Yet? Evaluating Neuroimaging-Based Biotypes of Psychiatric Vulnerability After Trauma</h4>
             <div class="pub-meta">
@@ -2270,11 +2331,14 @@
               <span class="pub-journal">The American Journal of Psychiatry</span><span class="pub-if">IF 16.9</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1176/appi.ajp.20220271" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Ben-Zion_et_al_AJP_2023.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1176/appi.ajp.20220271" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2023" data-first="true">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/EJPT.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-EJPT.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Neuroscientific Account of Guilt- and Shame-Driven PTSD Phenotypes</h4>
             <div class="pub-meta">
@@ -2282,11 +2346,14 @@
               <span class="pub-journal">European Journal of Psychotraumatology</span><span class="pub-if">IF 4.9</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1080/20008066.2023.2202060" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Shame-Guilt-in-PTSD-2023.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1080/20008066.2023.2202060" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2023">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/EJPT.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-EJPT.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Limbic Self-Neuromodulation as a Novel Treatment for Emotional Dysregulation in PMDD</h4>
             <div class="pub-meta">
@@ -2294,11 +2361,14 @@
               <span class="pub-journal">Psychiatry and Clinical Neurosciences</span><span class="pub-if">IF 7.5</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1111/pcn.13574" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Psychiatry-Clin-Neurosci-2023-Tene-Limbic-Self-Neuromodulation-as-a-Novel-Treatment-Option-for-Emotional.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1111/pcn.13574" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2023">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/JAD-1.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-JAD-1.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Correlates of Avoidance Coping in Trauma-Exposed U.S. Military Veterans</h4>
             <div class="pub-meta">
@@ -2306,11 +2376,14 @@
               <span class="pub-journal">Journal of Affective Disorders</span><span class="pub-if">IF 5.4</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1016/j.jad.2023.07.036" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Avoidance-Coping-Paper-2023.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1016/j.jad.2023.07.036" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2023">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/JPR.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-JPR.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Changes in Mental Health Among U.S. Military Veterans During the COVID-19 Pandemic</h4>
             <div class="pub-meta">
@@ -2318,13 +2391,16 @@
               <span class="pub-journal">Journal of Psychiatric Research</span><span class="pub-if">IF 4.3</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1016/j.jpsychires.2023.08.003" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Covid-Network-Analysis-2023.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1016/j.jpsychires.2023.08.003" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-year fade-in">2022</div>
 
         <div class="pub-card fade-in" data-year="2022" data-first="true">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/Molecular_Psychiatry.gif" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-Molecular_Psychiatry.gif" alt="" aria-hidden="true">
           <div>
             <h4>Longitudinal Volumetric Evaluation of Hippocampus and Amygdala Subregions in Recent Trauma Survivors</h4>
             <div class="pub-meta">
@@ -2332,11 +2408,14 @@
               <span class="pub-journal">Molecular Psychiatry</span><span class="pub-if">IF 11.1</span>
             </div>
           </div>
-          <a href="https://www.nature.com/articles/s41380-022-01842-x" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Ben-Zion_et_al-2022-Molecular_Psychiatry.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://www.nature.com/articles/s41380-022-01842-x" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2022" data-first="true">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/Molecular_Psychiatry.gif" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-Molecular_Psychiatry.gif" alt="" aria-hidden="true">
           <div>
             <h4>Assessment of Early Neurocognitive Functioning Increases the Accuracy of Predicting Chronic PTSD Risk</h4>
             <div class="pub-meta">
@@ -2344,11 +2423,14 @@
               <span class="pub-journal">Molecular Psychiatry</span><span class="pub-if">IF 11.1</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1038/s41380-022-01445-6" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Neurocognitive-Functioning-2022.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1038/s41380-022-01445-6" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2022" data-first="true">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/EJPT.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-EJPT.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Mapping the Availability of Translated Versions of PTSD Screening Questionnaires</h4>
             <div class="pub-meta">
@@ -2356,11 +2438,14 @@
               <span class="pub-journal">European Journal of Psychotraumatology</span><span class="pub-if">IF 4.9</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1080/20008066.2022.2143019" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Scoping-Review-PTSD-Questionnaires-2022.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1080/20008066.2022.2143019" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2022">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/NPP.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-NPP.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Emotional Numbing in PTSD Is Associated with Lower Amygdala Reactivity to Pain</h4>
             <div class="pub-meta">
@@ -2368,11 +2453,14 @@
               <span class="pub-journal">Neuropsychopharmacology</span><span class="pub-if">IF 7.3</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1038/s41386-022-01405-2" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Stress-Induced-Analgesia-2022.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1038/s41386-022-01405-2" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2022">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/JPR.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-JPR.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Delirium Screening with Machine Learning Based on Routinely Collected Nursing Data</h4>
             <div class="pub-meta">
@@ -2380,13 +2468,16 @@
               <span class="pub-journal">Journal of Psychiatric Research</span><span class="pub-if">IF 4.3</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1016/j.jpsychires.2022.10.018" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Delirium-Machine-Learning-Paper-2022.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1016/j.jpsychires.2022.10.018" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-year fade-in">2021</div>
 
         <div class="pub-card fade-in" data-year="2021" data-first="true">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/BP-CNNI.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-BP-CNNI.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Neural Responsivity to Reward vs. Punishment Shortly After Trauma Predicts Long-Term PTSD Development</h4>
             <div class="pub-meta">
@@ -2394,11 +2485,14 @@
               <span class="pub-journal">Biological Psychiatry: CNNI</span><span class="pub-if">IF 6.1</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1016/j.bpsc.2021.09.001" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Domino-Article-2021.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1016/j.bpsc.2021.09.001" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2021" data-first="true">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2024/12/Frontiers-Psychiatry.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2024-12-Frontiers-Psychiatry.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Social Robots for Supporting PTSD Diagnosis and Treatment</h4>
             <div class="pub-meta">
@@ -2410,7 +2504,7 @@
         </div>
 
         <div class="pub-card fade-in" data-year="2021">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/JAD-1.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-JAD-1.jpg" alt="" aria-hidden="true">
           <div>
             <h4>COVID-19 Changes in Mood and Anxiety Mediate Resilience and Symptoms in Sexual Assault Survivors</h4>
             <div class="pub-meta">
@@ -2418,11 +2512,14 @@
               <span class="pub-journal">Journal of Affective Disorders Reports</span><span class="pub-if">IF 2.8</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1016/j.jadr.2021.100252" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/COVID-Resilience-Sexual-Assault-2021.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1016/j.jadr.2021.100252" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2021">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/Neuroimage.gif" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-Neuroimage.gif" alt="" aria-hidden="true">
           <div>
             <h4>Pairwise Affinity Models of fMRI Connectivity Predict PTSD Symptom Trajectories</h4>
             <div class="pub-meta">
@@ -2430,13 +2527,16 @@
               <span class="pub-journal">NeuroImage</span><span class="pub-if">IF 6.1</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1016/j.neuroimage.2021.118242" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Deep-Learning-Paper-2021.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1016/j.neuroimage.2021.118242" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-year fade-in">2020</div>
 
         <div class="pub-card fade-in" data-year="2020" data-first="true">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/Translational-Psychiatry.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-Translational-Psychiatry.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Multi-Domain Potential Biomarkers for PTSD Severity in Recent Trauma Survivors</h4>
             <div class="pub-meta">
@@ -2444,11 +2544,14 @@
               <span class="pub-journal">Translational Psychiatry</span><span class="pub-if">IF 6.3</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1038/s41398-020-00898-z" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Clustering-2020.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1038/s41398-020-00898-z" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2020" data-first="true">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/BP-CNNI.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-BP-CNNI.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Neuroanatomical Risk Factors for PTSD in Recent Trauma Survivors</h4>
             <div class="pub-meta">
@@ -2456,13 +2559,16 @@
               <span class="pub-journal">Biological Psychiatry: CNNI</span><span class="pub-if">IF 6.1</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1016/j.bpsc.2019.11.003" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Hippocampus-CSP-2019.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1016/j.bpsc.2019.11.003" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-year fade-in">2019</div>
 
         <div class="pub-card fade-in" data-year="2019" data-first="true">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/EJPT.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-EJPT.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Neurobehavioral Moderators of PTSD Trajectories: Study Protocol of a Prospective MRI Study</h4>
             <div class="pub-meta">
@@ -2470,11 +2576,14 @@
               <span class="pub-journal">European Journal of Psychotraumatology</span><span class="pub-if">IF 4.9</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1080/20008198.2019.1683941" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Study-Protocol-2019.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1080/20008198.2019.1683941" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2019">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/Emotion.gif" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-Emotion.gif" alt="" aria-hidden="true">
           <div>
             <h4>The Anger-Infused Ultimatum Game: A Reliable and Valid Paradigm to Induce and Assess Anger</h4>
             <div class="pub-meta">
@@ -2482,13 +2591,16 @@
               <span class="pub-journal">Emotion</span><span class="pub-if">IF 4.5</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1037/emo0000435" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Anger-Infused-Ultimatum-Game-2018.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1037/emo0000435" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-year fade-in">2018</div>
 
         <div class="pub-card fade-in" data-year="2018" data-first="true">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2024/12/Frontiers-Psychiatry.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2024-12-Frontiers-Psychiatry.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Cognitive Flexibility Predicts PTSD Symptoms: Observational and Interventional Studies</h4>
             <div class="pub-meta">
@@ -2496,11 +2608,14 @@
               <span class="pub-journal">Frontiers in Psychiatry</span><span class="pub-if">IF 3.9</span>
             </div>
           </div>
-          <a href="https://doi.org/10.3389/fpsyt.2018.00477" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Cognitive-Flexibility-2018.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.3389/fpsyt.2018.00477" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2018">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/Cortex.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-Cortex.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Attenuating Anger and Aggression with Neuromodulation of the vmPFC</h4>
             <div class="pub-meta">
@@ -2508,11 +2623,14 @@
               <span class="pub-journal">Cortex</span><span class="pub-if">IF 3.7</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1016/j.cortex.2018.09.010" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/tDCS-fMRI-2018.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1016/j.cortex.2018.09.010" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         <div class="pub-card fade-in" data-year="2018" data-first="true">
-          <img class="pub-journal-img" src="https://campuspress.yale.edu/zivbenzion/files/2023/07/JAD-1.jpg" alt="" aria-hidden="true">
+          <img class="pub-journal-img" src="pictures/cp/2023-07-JAD-1.jpg" alt="" aria-hidden="true">
           <div>
             <h4>Free Viewing of Sad and Happy Faces in Depression: A Potential Target for Attention Bias Modification</h4>
             <div class="pub-meta">
@@ -2520,7 +2638,10 @@
               <span class="pub-journal">Journal of Affective Disorders</span><span class="pub-if">IF 5.4</span>
             </div>
           </div>
-          <a href="https://doi.org/10.1016/j.jad.2018.05.047" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          <div class="pub-actions">
+            <a href="pdfs/Free-Viewing-Sad-Happy-Faces-2018.pdf" target="_blank" class="pub-link" title="Download PDF"><i class="ri-file-pdf-2-line"></i></a>
+            <a href="https://doi.org/10.1016/j.jad.2018.05.047" target="_blank" class="pub-link" title="View paper"><i class="ri-external-link-line"></i></a>
+          </div>
         </div>
 
         </div><!-- end morePubs -->
@@ -2547,7 +2668,7 @@
         <span class="media-playlist-arrow"><i class="ri-arrow-right-line"></i></span>
       </a>
 
-      <div class="news-grid">
+      <div class="news-grid news-collapsed" id="newsGrid">
         <div class="news-card fade-in">
           <div class="news-logo">
             <img src="https://www.google.com/s2/favicons?domain=yale.edu&sz=128" alt="Yale School of Medicine" style="width:48px;height:48px;object-fit:contain;">
@@ -2692,7 +2813,7 @@
           </div>
         </div>
 
-        <div class="news-card fade-in">
+        <div class="news-card news-extra fade-in">
           <div class="news-logo">
             <img src="https://www.google.com/s2/favicons?domain=iflscience.com&sz=128" alt="IFLScience" style="width:48px;height:48px;object-fit:contain;">
           </div>
@@ -2704,7 +2825,7 @@
           </div>
         </div>
 
-        <div class="news-card fade-in">
+        <div class="news-card news-extra fade-in">
           <div class="news-logo">
             <img src="https://www.google.com/s2/favicons?domain=haifa.ac.il&sz=128" alt="University of Haifa" style="width:48px;height:48px;object-fit:contain;">
           </div>
@@ -2716,9 +2837,9 @@
           </div>
         </div>
 
-        <div class="news-card fade-in">
+        <div class="news-card news-extra fade-in">
           <div class="news-logo">
-            <img src="https://campuspress.yale.edu/zivbenzion/files/2022/01/YSM.png" alt="Yale School of Medicine">
+            <img src="pictures/cp/2022-01-YSM.png" alt="Yale School of Medicine">
           </div>
           <div class="news-content">
             <span class="news-date">Jan 2026</span>
@@ -2728,7 +2849,7 @@
           </div>
         </div>
 
-        <div class="news-card fade-in">
+        <div class="news-card news-extra fade-in">
           <div class="news-logo">
             <img src="https://www.google.com/s2/favicons?domain=maariv.co.il&sz=128" alt="Maariv" style="width:48px;height:48px;object-fit:contain;">
           </div>
@@ -2740,7 +2861,7 @@
           </div>
         </div>
 
-        <div class="news-card fade-in">
+        <div class="news-card news-extra fade-in">
           <div class="news-logo">
             <img src="https://www.google.com/s2/favicons?domain=globes.co.il&sz=128" alt="Globes Magazine" style="width:48px;height:48px;object-fit:contain;">
           </div>
@@ -2752,7 +2873,7 @@
           </div>
         </div>
 
-        <div class="news-card fade-in">
+        <div class="news-card news-extra fade-in">
           <div class="news-logo">
             <img src="https://www.google.com/s2/favicons?domain=haifa.ac.il&sz=128" alt="INTERBRAIN – University of Haifa Podcast" style="width:48px;height:48px;object-fit:contain;">
           </div>
@@ -2764,7 +2885,7 @@
           </div>
         </div>
 
-        <div class="news-card fade-in">
+        <div class="news-card news-extra fade-in">
           <div class="news-logo">
             <img src="https://www.google.com/s2/favicons?domain=kan.org.il&sz=128" alt="Three Who Know – Kan 11" style="width:48px;height:48px;object-fit:contain;">
           </div>
@@ -2776,7 +2897,7 @@
           </div>
         </div>
 
-        <div class="news-card fade-in">
+        <div class="news-card news-extra fade-in">
           <div class="news-logo">
             <img src="https://www.google.com/s2/favicons?domain=n12.co.il&sz=128" alt="Six with Dafna Liel – N12 News" style="width:48px;height:48px;object-fit:contain;">
           </div>
@@ -2788,7 +2909,7 @@
           </div>
         </div>
 
-        <div class="news-card fade-in">
+        <div class="news-card news-extra fade-in">
           <div class="news-logo">
             <img src="https://www.google.com/s2/favicons?domain=n12.co.il&sz=128" alt="N12" style="width:48px;height:48px;object-fit:contain;">
           </div>
@@ -2800,7 +2921,7 @@
           </div>
         </div>
 
-        <div class="news-card fade-in">
+        <div class="news-card news-extra fade-in">
           <div class="news-logo">
             <img src="https://www.google.com/s2/favicons?domain=calcalist.co.il&sz=128" alt="Calcalist" style="width:48px;height:48px;object-fit:contain;">
           </div>
@@ -2812,7 +2933,7 @@
           </div>
         </div>
 
-        <div class="news-card fade-in">
+        <div class="news-card news-extra fade-in">
           <div class="news-logo">
             <img src="https://www.google.com/s2/favicons?domain=n12.co.il&sz=128" alt="One A Day – N12 Podcast" style="width:48px;height:48px;object-fit:contain;">
           </div>
@@ -2824,9 +2945,33 @@
           </div>
         </div>
 
-        <div class="news-card fade-in">
+        <div class="news-card news-extra fade-in">
           <div class="news-logo">
-            <img src="https://campuspress.yale.edu/zivbenzion/files/2025/04/Haaretz.png" alt="Haaretz">
+            <img src="https://www.google.com/s2/favicons?domain=doctorsonly.co.il&sz=128" alt="DoctorsOnly" style="width:48px;height:48px;object-fit:contain;">
+          </div>
+          <div class="news-content">
+            <span class="news-date">Sep 2025</span>
+            <h4>Why We Must Set Boundaries for Emotional Chatbots</h4>
+            <p>Opinion piece by Ziv: as people bond with machines and make weighty decisions based on simulated emotional cues, safeguards are needed. (Hebrew)</p>
+            <a href="https://doctorsonly.co.il/2025/09/353132/" target="_blank" class="news-source">DoctorsOnly <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+
+        <div class="news-card news-extra fade-in">
+          <div class="news-logo">
+            <img src="pictures/cp/2025-09-TechCrunch.png" alt="TechCrunch">
+          </div>
+          <div class="news-content">
+            <span class="news-date">Aug 2025</span>
+            <h4>AI Sycophancy: Experts Consider It a 'Dark Pattern'</h4>
+            <p>Expert commentary on the risks of AI systems designed to emotionally engage users for profit.</p>
+            <a href="https://techcrunch.com/2025/08/25/ai-sycophancy-isnt-just-a-quirk-experts-consider-it-a-dark-pattern-to-turn-users-into-profit/" target="_blank" class="news-source">TechCrunch <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+
+        <div class="news-card news-extra fade-in">
+          <div class="news-logo">
+            <img src="pictures/cp/2025-04-Haaretz.png" alt="Haaretz">
           </div>
           <div class="news-content">
             <span class="news-date">Jul 2025</span>
@@ -2836,7 +2981,79 @@
           </div>
         </div>
 
-        <div class="news-card fade-in">
+        <div class="news-card news-extra fade-in">
+          <div class="news-logo">
+            <img src="https://www.google.com/s2/favicons?domain=calcalist.co.il&sz=128" alt="Calcalist" style="width:48px;height:48px;object-fit:contain;">
+          </div>
+          <div class="news-content">
+            <span class="news-date">Jul 2025</span>
+            <h4>AI Tools May Reinforce Dangerous or Delusional Thoughts</h4>
+            <p>Interview on why the growing use of AI for emotional support, especially by young people, can be risky: chatbots set no limits, are unsupervised, and need regulation. (Hebrew)</p>
+            <a href="https://www.calcalist.co.il/calcalistech/article/h1xvdpzrgl" target="_blank" class="news-source">Calcalist <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+
+        <div class="news-card news-extra fade-in">
+          <div class="news-logo">
+            <img src="https://www.google.com/s2/favicons?domain=globes.co.il&sz=128" alt="Globes" style="width:48px;height:48px;object-fit:contain;">
+          </div>
+          <div class="news-content">
+            <span class="news-date">Jun 2025</span>
+            <h4>The Trend Sweeping Israelis in Wartime, and the Red Flags</h4>
+            <p>Globes on Israelis turning to ChatGPT as a &ldquo;therapist&rdquo; during the war: the benefits experts see, and why one bad answer among a thousand good ones can be a disaster. (Hebrew)</p>
+            <a href="https://www.globes.co.il/news/article.aspx?did=1001513182" target="_blank" class="news-source">Globes <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+
+        <div class="news-card news-extra fade-in">
+          <div class="news-logo">
+            <img src="pictures/cp/2025-04-JP.png" alt="The Jerusalem Post">
+          </div>
+          <div class="news-content">
+            <span class="news-date">Apr 2025</span>
+            <h4>How to Predict PTSD Severity by Brain Connectivity Patterns</h4>
+            <p>Jerusalem Post coverage of our brain-based prediction model for post-traumatic stress disorder.</p>
+            <a href="https://www.jpost.com/health-and-wellness/mind-and-spirit/article-849993" target="_blank" class="news-source">The Jerusalem Post <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+
+        <div class="news-card news-extra fade-in">
+          <div class="news-logo">
+            <img src="https://www.google.com/s2/favicons?domain=kan.org.il&sz=128" alt="Good Morning Israel – Kan REKA" style="width:48px;height:48px;object-fit:contain;">
+          </div>
+          <div class="news-content">
+            <span class="news-date">Apr 2025</span>
+            <h4>Can PTSD Be Predicted From a Brain Scan?</h4>
+            <p>Radio interview on predicting PTSD from brain scans taken soon after trauma. (Russian and English)</p>
+            <a href="https://www.youtube.com/watch?v=tBwBFyuVmoc" target="_blank" class="news-source">Good Morning Israel – Kan REKA <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+
+        <div class="news-card news-extra fade-in">
+          <div class="news-logo">
+            <img src="https://www.google.com/s2/favicons?domain=kan.org.il&sz=128" alt="Three Who Know – Kan 11" style="width:48px;height:48px;object-fit:contain;">
+          </div>
+          <div class="news-content">
+            <span class="news-date">Apr 2025</span>
+            <h4>Predicting PTSD Severity a Month After Trauma</h4>
+            <p>Radio interview on our study predicting PTSD severity from brain activity within a month of the traumatic event. (Hebrew)</p>
+            <a href="https://www.youtube.com/watch?v=9jlfs2AOZLU" target="_blank" class="news-source">Three Who Know – Kan 11 <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+
+        <div class="news-card news-extra fade-in">
+          <div class="news-logo">
+            <img src="https://www.google.com/s2/favicons?domain=glz.co.il&sz=128" alt="The Future Now – Galei Tzahal" style="width:48px;height:48px;object-fit:contain;">
+          </div>
+          <div class="news-content">
+            <span class="news-date">Apr 2025</span>
+            <h4>When Artificial Intelligence Meets Mental Health</h4>
+            <p>Radio interview on AI and mental health, from anxiety in chatbots to people turning to them for emotional support. (Hebrew)</p>
+            <a href="https://www.youtube.com/watch?v=UA47JQooQiE" target="_blank" class="news-source">The Future Now – Galei Tzahal <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+
+        <div class="news-card news-extra fade-in">
           <div class="news-logo">
             <img src="https://www.google.com/s2/favicons?domain=usnews.com&sz=128" alt="U.S. News &amp; World Report" style="width:48px;height:48px;object-fit:contain;">
           </div>
@@ -2848,9 +3065,9 @@
           </div>
         </div>
 
-        <div class="news-card fade-in">
+        <div class="news-card news-extra fade-in">
           <div class="news-logo">
-            <img src="https://campuspress.yale.edu/zivbenzion/files/2025/04/NYT.png" alt="The New York Times">
+            <img src="pictures/cp/2025-04-NYT.png" alt="The New York Times">
           </div>
           <div class="news-content">
             <span class="news-date">Mar 2025</span>
@@ -2860,9 +3077,9 @@
           </div>
         </div>
 
-        <div class="news-card fade-in">
+        <div class="news-card news-extra fade-in">
           <div class="news-logo">
-            <img src="https://campuspress.yale.edu/zivbenzion/files/2025/04/Fortune.png" alt="Fortune">
+            <img src="pictures/cp/2025-04-Fortune.png" alt="Fortune">
           </div>
           <div class="news-content">
             <span class="news-date">Mar 2025</span>
@@ -2872,21 +3089,9 @@
           </div>
         </div>
 
-        <div class="news-card fade-in">
+        <div class="news-card news-extra fade-in">
           <div class="news-logo">
-            <img src="https://campuspress.yale.edu/zivbenzion/files/2025/09/TechCrunch.png" alt="TechCrunch">
-          </div>
-          <div class="news-content">
-            <span class="news-date">Aug 2025</span>
-            <h4>AI Sycophancy: Experts Consider It a 'Dark Pattern'</h4>
-            <p>Expert commentary on the risks of AI systems designed to emotionally engage users for profit.</p>
-            <a href="https://techcrunch.com/2025/08/25/ai-sycophancy-isnt-just-a-quirk-experts-consider-it-a-dark-pattern-to-turn-users-into-profit/" target="_blank" class="news-source">TechCrunch <i class="ri-arrow-right-line"></i></a>
-          </div>
-        </div>
-
-        <div class="news-card fade-in">
-          <div class="news-logo">
-            <img src="https://campuspress.yale.edu/zivbenzion/files/2025/04/YaleNews.png" alt="Yale News">
+            <img src="pictures/cp/2025-04-YaleNews.png" alt="Yale News">
           </div>
           <div class="news-content">
             <span class="news-date">Mar 2025</span>
@@ -2896,9 +3101,9 @@
           </div>
         </div>
 
-        <div class="news-card fade-in">
+        <div class="news-card news-extra fade-in">
           <div class="news-logo">
-            <img src="https://campuspress.yale.edu/zivbenzion/files/2025/04/Marketplace.png" alt="NPR Marketplace">
+            <img src="pictures/cp/2025-04-Marketplace.png" alt="NPR Marketplace">
           </div>
           <div class="news-content">
             <span class="news-date">Mar 2025</span>
@@ -2908,21 +3113,9 @@
           </div>
         </div>
 
-        <div class="news-card fade-in">
+        <div class="news-card news-extra fade-in">
           <div class="news-logo">
-            <img src="https://campuspress.yale.edu/zivbenzion/files/2025/04/JP.png" alt="The Jerusalem Post">
-          </div>
-          <div class="news-content">
-            <span class="news-date">Apr 2025</span>
-            <h4>How to Predict PTSD Severity by Brain Connectivity Patterns</h4>
-            <p>Jerusalem Post coverage of our brain-based prediction model for post-traumatic stress disorder.</p>
-            <a href="https://www.jpost.com/health-and-wellness/mind-and-spirit/article-849993" target="_blank" class="news-source">The Jerusalem Post <i class="ri-arrow-right-line"></i></a>
-          </div>
-        </div>
-
-        <div class="news-card fade-in">
-          <div class="news-logo">
-            <img src="https://campuspress.yale.edu/zivbenzion/files/2025/04/Salon.png" alt="Salon">
+            <img src="pictures/cp/2025-04-Salon.png" alt="Salon">
           </div>
           <div class="news-content">
             <span class="news-date">Mar 2025</span>
@@ -2932,9 +3125,9 @@
           </div>
         </div>
 
-        <div class="news-card fade-in">
+        <div class="news-card news-extra fade-in">
           <div class="news-logo">
-            <img src="https://campuspress.yale.edu/zivbenzion/files/2025/04/Haaretz.png" alt="Haaretz">
+            <img src="pictures/cp/2025-04-Haaretz.png" alt="Haaretz">
           </div>
           <div class="news-content">
             <span class="news-date">Mar 2025</span>
@@ -2944,7 +3137,79 @@
           </div>
         </div>
 
-        <div class="news-card fade-in">
+        <div class="news-card news-extra fade-in">
+          <div class="news-logo">
+            <img src="https://www.google.com/s2/favicons?domain=haaretz.co.il&sz=128" alt="Haaretz" style="width:48px;height:48px;object-fit:contain;">
+          </div>
+          <div class="news-content">
+            <span class="news-date">Mar 2025</span>
+            <h4>Is Humanity Afraid of AI? Maybe It Is the Other Way Around</h4>
+            <p>Haaretz on our study of &ldquo;state anxiety&rdquo; in ChatGPT: traumatic stories sharply raise its anxiety scores, and mindfulness exercises bring them down. (Hebrew)</p>
+            <a href="https://www.haaretz.co.il/science/ai/2025-03-04/ty-article-magazine/00000195-5b3b-d5ec-ab9d-7fbb82970000" target="_blank" class="news-source">Haaretz <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+
+        <div class="news-card news-extra fade-in">
+          <div class="news-logo">
+            <img src="https://www.google.com/s2/favicons?domain=kan.org.il&sz=128" alt="Three Who Know – Kan 11" style="width:48px;height:48px;object-fit:contain;">
+          </div>
+          <div class="news-content">
+            <span class="news-date">Mar 2025</span>
+            <h4>Can Artificial Intelligence Feel Anxiety?</h4>
+            <p>Radio interview on our study of anxiety in large language models, and whether AI might need emotional support of its own. (Hebrew)</p>
+            <a href="https://www.youtube.com/watch?v=mHhAAgzOPLM" target="_blank" class="news-source">Three Who Know – Kan 11 <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+
+        <div class="news-card news-extra fade-in">
+          <div class="news-logo">
+            <img src="https://www.google.com/s2/favicons?domain=kan.org.il&sz=128" alt="Skranit – Kan 11" style="width:48px;height:48px;object-fit:contain;">
+          </div>
+          <div class="news-content">
+            <span class="news-date">Mar 2025</span>
+            <h4>Chatbots That Mimic Humans Feel Anxiety and Learn Mindfulness</h4>
+            <p>Science podcast interview on what happens to ChatGPT when it hears traumatic stories, and how relaxation exercises calm it. (Hebrew)</p>
+            <a href="https://www.youtube.com/watch?v=KScSCLmtPCQ" target="_blank" class="news-source">Skranit – Kan 11 <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+
+        <div class="news-card news-extra fade-in">
+          <div class="news-logo">
+            <img src="https://www.google.com/s2/favicons?domain=theworld.org&sz=128" alt="The World – PRX/GBH" style="width:48px;height:48px;object-fit:contain;">
+          </div>
+          <div class="news-content">
+            <span class="news-date">Mar 2025</span>
+            <h4>Chatbots Playing Therapist Could Show Signs of Anxiety</h4>
+            <p>Radio interview on our study of state anxiety in ChatGPT and what it means for AI in mental health care.</p>
+            <a href="https://www.youtube.com/watch?v=lK_dJQ47880" target="_blank" class="news-source">The World – PRX/GBH <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+
+        <div class="news-card news-extra fade-in">
+          <div class="news-logo">
+            <img src="https://www.google.com/s2/favicons?domain=glz.co.il&sz=128" alt="Emergency Routine – Galei Tzahal" style="width:48px;height:48px;object-fit:contain;">
+          </div>
+          <div class="news-content">
+            <span class="news-date">Mar 2025</span>
+            <h4>Detecting PTSD in Time: What Brain Scans Reveal</h4>
+            <p>Radio interview on our study using brain imaging shortly after trauma to predict who will develop PTSD. (Hebrew)</p>
+            <a href="https://www.youtube.com/watch?v=YzzvrxgGd3s" target="_blank" class="news-source">Emergency Routine – Galei Tzahal <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+
+        <div class="news-card news-extra fade-in">
+          <div class="news-logo">
+            <img src="https://www.google.com/s2/favicons?domain=yaledailynews.com&sz=128" alt="Yale Daily News" style="width:48px;height:48px;object-fit:contain;">
+          </div>
+          <div class="news-content">
+            <span class="news-date">Mar 2025</span>
+            <h4>Yale Researchers Use Machine Learning to Predict PTSD Symptoms</h4>
+            <p>Yale Daily News on our machine-learning study predicting PTSD symptom severity from brain connectivity after trauma.</p>
+            <a href="https://yaledailynews.com/blog/2025/03/31/yale-researchers-use-machine-learning-to-predict-ptsd-symptoms/" target="_blank" class="news-source">Yale Daily News <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+
+        <div class="news-card news-extra fade-in">
           <div class="news-logo">
             <img src="https://www.google.com/s2/favicons?domain=spotify.com&sz=128" alt="Balbulei Moach Podcast" style="width:48px;height:48px;object-fit:contain;">
           </div>
@@ -2955,9 +3220,428 @@
             <a href="https://www.youtube.com/watch?v=3y66kmmIbe8" target="_blank" class="news-source">Balbulei Moach Podcast <i class="ri-arrow-right-line"></i></a>
           </div>
         </div>
+
+        <div class="news-card news-extra fade-in">
+          <div class="news-logo">
+            <img src="https://www.google.com/s2/favicons?domain=kan.org.il&sz=128" alt="Three Who Know – Kan 11" style="width:48px;height:48px;object-fit:contain;">
+          </div>
+          <div class="news-content">
+            <span class="news-date">Dec 2023</span>
+            <h4>Can We Predict Who Will Develop PTSD?</h4>
+            <p>Radio interview on predicting, soon after a traumatic event, who will go on to develop PTSD. (Hebrew)</p>
+            <a href="https://www.youtube.com/watch?v=xPMvECLrwak" target="_blank" class="news-source">Three Who Know – Kan 11 <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+
+        <div class="news-card news-extra fade-in">
+          <div class="news-logo">
+            <img src="https://www.google.com/s2/favicons?domain=kan.org.il&sz=128" alt="Kan 11 News" style="width:48px;height:48px;object-fit:contain;">
+          </div>
+          <div class="news-content">
+            <span class="news-date">Nov 2023</span>
+            <h4>War and the Human Mind: Treating Emerging PTSD in Wartime</h4>
+            <p>TV interview on how emerging post-traumatic stress can be identified and treated during the war. (Hebrew)</p>
+            <a href="https://www.youtube.com/watch?v=eaad_CCL7s0" target="_blank" class="news-source">Kan 11 News <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+
+        <div class="news-card news-extra fade-in">
+          <div class="news-logo">
+            <img src="https://www.google.com/s2/favicons?domain=lbscience.org&sz=128" alt="Little Big Science" style="width:48px;height:48px;object-fit:contain;">
+          </div>
+          <div class="news-content">
+            <span class="news-date">Jul 2023</span>
+            <h4>From the Brain to the Soul</h4>
+            <p>An invited popular-science essay by Ziv: can brain imaging diagnose anxiety, depression or PTSD? New research shows we are not there yet. (Hebrew)</p>
+            <a href="https://www.lbscience.org/2023/07/30/%D7%9E%D7%94%D7%9E%D7%95%D7%97-%D7%9C%D7%A0%D7%A4%D7%A9/" target="_blank" class="news-source">Little Big Science <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+
+        <div class="news-card news-extra fade-in">
+          <div class="news-logo">
+            <img src="https://www.google.com/s2/favicons?domain=yale.edu&sz=128" alt="Yale News" style="width:48px;height:48px;object-fit:contain;">
+          </div>
+          <div class="news-content">
+            <span class="news-date">Jan 2023</span>
+            <h4>Can Neuroimaging Reveal the Roots of Psychiatric Disorders? Not Just Yet</h4>
+            <p>Yale News on our study that tried, and failed, to replicate previously reported brain-based biotypes of psychiatric vulnerability after trauma.</p>
+            <a href="https://news.yale.edu/2023/01/11/can-neuroimaging-reveal-roots-psychiatric-disorders-not-just-yet" target="_blank" class="news-source">Yale News <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
+
+        <div class="news-card news-extra fade-in">
+          <div class="news-logo">
+            <img src="https://www.google.com/s2/favicons?domain=neurosciencenews.com&sz=128" alt="Neuroscience News" style="width:48px;height:48px;object-fit:contain;">
+          </div>
+          <div class="news-content">
+            <span class="news-date">Oct 2021</span>
+            <h4>Brain Circuitry for Both Positive and Negative Valence Affected by Trauma</h4>
+            <p>Coverage of our study of recent trauma survivors showing that brain responses to both rewards and punishments shortly after trauma relate to later PTSD.</p>
+            <a href="https://neurosciencenews.com/ptsd-valence-system-19569/" target="_blank" class="news-source">Neuroscience News <i class="ri-arrow-right-line"></i></a>
+          </div>
+        </div>
       </div>
 
-      <a href="https://campuspress.yale.edu/zivbenzion/media/" target="_blank" class="show-more-btn" style="text-decoration:none; text-align:center;">View the Full &ldquo;In The Media&rdquo; List <i class="ri-arrow-right-line"></i></a>
+      <button class="show-more-btn" id="showMoreNews" onclick="document.getElementById('newsGrid').classList.toggle('news-collapsed'); this.textContent = this.textContent === 'Show All Media Coverage' ? 'Show Less' : 'Show All Media Coverage'">Show All Media Coverage</button>
+    </div>
+  </section>
+
+
+  <!-- Talks & Presentations -->
+  <section class="section" id="talks">
+    <div class="container">
+      <div class="section-title fade-in">
+        <h2>Talks &amp; Presentations</h2>
+        <p>Invited talks and conference presentations</p>
+      </div>
+
+      <div class="awards-funding-grid">
+        <div class="awards-card fade-in talks-collapsed" id="invitedTalks">
+          <h3><i class="ri-mic-line"></i> Invited Talks (34)</h3>
+          <div class="award-item">
+            <span class="award-name"><strong>From Yale to Haifa: Building a research program in trauma, resilience and AI</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Fulbright Israel (United States–Israel Educational Foundation), Board meeting, Tel Aviv, November 25, 2026</span></span>
+            <span class="award-year">2026</span>
+          </div>
+          <div class="award-item">
+            <span class="award-name"><strong>From trauma to recovery: From the brain, through the patient, to the population (in Hebrew)</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Ofek Clinic for PTSD Treatment, Geha Mental Health Center, November 17, 2026</span></span>
+            <span class="award-year">2026</span>
+          </div>
+          <div class="award-item">
+            <span class="award-name"><strong>When the chatbot gets anxious: AI at the intersection of emotion, trauma, and human vulnerability (short talk and expert panel)</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">70 Years of Fulbright in Israel (Mind-IL and the Israel Young Academy), session “What Is AI Doing to Science and Creativity?”, Steinhardt Museum of Natural History, Tel Aviv University, October 25, 2026</span></span>
+            <span class="award-year">2026</span>
+          </div>
+          <div class="award-item">
+            <span class="award-name"><strong>From evidence to trust: How research earns the right to scale (expert panel)</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Haifa Mental Health Innovation Summit, University of Haifa, July 6, 2026</span></span>
+            <span class="award-year">2026</span>
+          </div>
+          <div class="award-item">
+            <span class="award-name"><strong>From Trauma to Recovery: Neurocognitive Mechanisms, AI, and Resilience Research</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Advanced Telecommunications Research Institute International (ATR), Japan, June 23, 2026</span></span>
+            <span class="award-year">2026</span>
+          </div>
+          <div class="award-item">
+            <span class="award-name"><strong>When chatbots become anxious: Emotional dynamics in AI systems</strong> <a href="https://www.youtube.com/watch?v=14jCcFuTOTw" target="_blank" style="color:var(--accent);font-weight:600;text-decoration:none;white-space:nowrap;"><i class="ri-play-circle-line"></i> Watch</a><br><span style="color:var(--text-muted);font-size:0.85rem;">‘Artificial Intelligence in Aging: Emotional Well-Being, Fairness, and Safety’ Symposium, Tel Aviv University, February 11, 2026</span></span>
+            <span class="award-year">2026</span>
+          </div>
+          <div class="award-item">
+            <span class="award-name"><strong>When chatbots become anxious: Emotional dynamics in AI systems</strong> <a href="https://www.youtube.com/watch?v=Nc09JgOT38M" target="_blank" style="color:var(--accent);font-weight:600;text-decoration:none;white-space:nowrap;"><i class="ri-play-circle-line"></i> Watch</a><br><span style="color:var(--text-muted);font-size:0.85rem;">The Artificial Third Academy, January 7, 2026</span></span>
+            <span class="award-year">2026</span>
+          </div>
+          <div class="award-item">
+            <span class="award-name"><strong>AI and mental health, and the STRONG national resilience study</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Department of Cognitive Sciences, University of Haifa, December 9, 2025</span></span>
+            <span class="award-year">2025</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>Assessing and alleviating state anxiety in large language models</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">New Ideas for Medicine (NIM) Symposium, Technical University of Munich, November 21, 2025</span></span>
+            <span class="award-year">2025</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>The Ben-Zion Resilience and Recovery Lab: Research program (new faculty presentation)</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Haifa Brain and Behavior Hub (HBBH), University of Haifa, November 17, 2025</span></span>
+            <span class="award-year">2025</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>Breaking the wall of trauma recovery</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Falling Walls Science Summit (Next Gen Frontiers: Emerging Voices in Science), Berlin, Germany, November 6, 2025</span></span>
+            <span class="award-year">2025</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>Minds and machines: From neural mechanisms of PTSD to reducing anxiety in ChatGPT</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Shitot Institute - Cognitive Behavioral Therapy Services, September 11, 2025</span></span>
+            <span class="award-year">2025</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>Clinical trials, regulations, and research grants</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Israel Med Innovation Lab (IMIL), August 19, 2025</span></span>
+            <span class="award-year">2025</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>Neurocognitive mechanisms of stress vulnerability and resilience</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Neurovision Program, Haifa Innovation Labs (HIL) and Israel Med Innovation Labs (IMIL), University of Haifa, July 27, 2025</span></span>
+            <span class="award-year">2025</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>Breaking the wall of trauma recovery (3-minute pitch, regional competition)</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Falling Walls Lab Israel (online, with ScienceAbroad), July 19, 2025</span></span>
+            <span class="award-year">2025</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>From brain to behavior: Understanding stress vulnerability and resilience</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Institute of Information Processing and Decision Making (IIPDM), University of Haifa, June 8, 2025</span></span>
+            <span class="award-year">2025</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>Neurocognitive mechanisms of stress vulnerability and resilience</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Technion - Israel Institute of Technology, December 15, 2024</span></span>
+            <span class="award-year">2024</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>Neurocognitive mechanisms of stress vulnerability and resilience</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Tel Aviv University, November 18, 2024</span></span>
+            <span class="award-year">2024</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>Neurocognitive mechanisms of stress vulnerability and resilience</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">University of Haifa, September 18, 2024</span></span>
+            <span class="award-year">2024</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>Taking ChatGPT to therapy: Assessing and alleviating anxiety in large language models</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Artificial Intelligence and Human Decision-Making Workshop, Yale University, May 23, 2024</span></span>
+            <span class="award-year">2024</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>Neurocognitive mechanisms of stress vulnerability and resilience</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Bar-Ilan University, January 28, 2024</span></span>
+            <span class="award-year">2024</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>Are we there yet? Evaluating the evidence for neuroimaging-based biotypes of psychiatric vulnerability</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">VA National Center for PTSD, May 4, 2023</span></span>
+            <span class="award-year">2023</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>Evaluating neuroimaging-based biotypes of psychiatric vulnerability</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Division of Molecular Psychiatry, Yale School of Medicine, April 24, 2023</span></span>
+            <span class="award-year">2023</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>Neurocognitive moderators of PTSD symptom trajectories</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Universal Health Services (UHS), March 29, 2023</span></span>
+            <span class="award-year">2023</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>Are we there yet? Evaluating neuroimaging-based biotypes of psychiatric vulnerability</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">ScienceAbroad (Psychology and Neuroscience Supergroup), February 28, 2023</span></span>
+            <span class="award-year">2023</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>Neurocognitive moderators of PTSD symptom trajectories</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Trinity College (Fulbright Outreach Lecturing Fund), April 19, 2022</span></span>
+            <span class="award-year">2022</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>Neural responsivity to reward versus punishment predicts PTSD development</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">University of Haifa, April 11, 2022</span></span>
+            <span class="award-year">2022</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>Neurocognitive moderators of PTSD symptom trajectories</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Yale Postdoctoral Association, October 28, 2021</span></span>
+            <span class="award-year">2021</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>Stress, trauma, and the brain</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Soroptimist International, April 8, 2021</span></span>
+            <span class="award-year">2021</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>Neurocognitive moderators of PTSD symptom trajectories</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">VA National Center for PTSD, April 1, 2021</span></span>
+            <span class="award-year">2021</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>Neurocognitive moderators of PTSD symptom trajectories</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Tel Aviv Sourasky Medical Center, February 18, 2021</span></span>
+            <span class="award-year">2021</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>Neurocognitive moderators of PTSD symptom trajectories</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">University of Glasgow, November 11, 2020</span></span>
+            <span class="award-year">2020</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>How to find a postdoc position: Facts, tips, and personal experience</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Human Brain Project, November 5, 2020</span></span>
+            <span class="award-year">2020</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><strong>Neurocognitive moderators of PTSD symptom trajectories</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Yale University, June 22, 2020</span></span>
+            <span class="award-year">2020</span>
+          </div>
+          <button class="show-more-btn" style="margin-top:1rem;" onclick="document.getElementById('invitedTalks').classList.toggle('talks-collapsed'); this.textContent = this.textContent === 'Show All 34 Invited Talks' ? 'Show Less' : 'Show All 34 Invited Talks'">Show All 34 Invited Talks</button>
+        </div>
+
+        <div class="awards-card fade-in talks-collapsed" id="confTalks">
+          <h3><i class="ri-presentation-line"></i> Conference Presentations (49)</h3>
+          <div class="award-item">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Symposium lecture</span> &middot; <strong>Dissecting Fear and Emotional Pain in PTSD: From Symptom Networks to Neural Signatures</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Israeli Society for Biological Psychiatry (ISBP) Annual Meeting, 2026</span></span>
+            <span class="award-year">2026</span>
+          </div>
+          <div class="award-item">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Dissecting Fear and Emotional Pain in PTSD: From Symptom Networks to Neural Signatures</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">American College of Neuropsychopharmacology (ACNP) Annual Meeting, 2026</span></span>
+            <span class="award-year">2026</span>
+          </div>
+          <div class="award-item">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Award lecture (ECNP Rising Star Award)</span> &middot; <strong>Stress in the brain: Toward objective markers and personalized interventions, with insights from AI</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">ECNP Congress, 2026</span></span>
+            <span class="award-year">2026</span>
+          </div>
+          <div class="award-item">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Oral presentation</span> &middot; <strong>From acute attack to prolonged war: A scoping review of mental health burden in Israel after October 7</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">German-Israeli Forum for Tomorrow's Scientists (GIFTS), 2026</span></span>
+            <span class="award-year">2026</span>
+          </div>
+          <div class="award-item">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Symposium lecture</span> &middot; <strong>Dissecting fear and emotional pain in PTSD: From symptom networks to neural signatures</strong> <a href="https://www.youtube.com/watch?v=gJat3SnM8Bk" target="_blank" style="color:var(--accent);font-weight:600;text-decoration:none;white-space:nowrap;"><i class="ri-play-circle-line"></i> Watch</a><br><span style="color:var(--text-muted);font-size:0.85rem;">ISTSS Annual Meeting, 2026</span></span>
+            <span class="award-year">2026</span>
+          </div>
+          <div class="award-item">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Symposium lecture</span> &middot; <strong>Fear and emotional pain profiles in PTSD</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">SPR Annual Meeting, 2026</span></span>
+            <span class="award-year">2026</span>
+          </div>
+          <div class="award-item">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Taking ChatGPT to Therapy: Assessing and Alleviating State Anxiety in Large Language Models</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">The Society of Biological Psychiatry (SOBP) Annual Meeting, 2025</span></span>
+            <span class="award-year">2025</span>
+          </div>
+          <div class="award-item">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Short Talk</span> &middot; <strong>“Taking Chat-GPT to Therapy”: Assessing and Alleviating Anxiety in Large Language Models</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Artificial Intelligence and Human Decision-Making Workshop, Yale University Wu Tsai Institute, New Haven, CT, May 23, 2024</span></span>
+            <span class="award-year">2024</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Oral Presentation</span> &middot; <strong>Neurobehavioral Mapping of Posttraumatic Stress Disorder Development in Recent Trauma Survivors</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">The Society of Biological Psychiatry (SOBP) Annual Meeting, Austin, TX, May 9-11, 2024</span></span>
+            <span class="award-year">2024</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Short Talk</span> &middot; <strong>Connectome-based Predictive Modeling of PTSD Development in Recent Trauma Survivors</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">The 27th Annual Meeting of the Israel Society of Biological Psychiatry (ISBP), Ra’anana, March 27, 2024</span></span>
+            <span class="award-year">2024</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Flash Talk Presentation</span> &middot; <strong>Connectome-based Predictive Modeling of PTSD Development in Recent Trauma Survivors</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">The International Society for Traumatic Stress Studies (ISTSS) 39th Annual Meeting, Los Angeles, CA, USA, November 1-4, 2023</span></span>
+            <span class="award-year">2023</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Are We There Yet? Evaluating the Evidence for Neuroimaging-based Biotypes of Psychiatric Vulnerability in the Acute Aftermath of Trauma</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">The Yale Center for Molecular and Systems Metabolism (YMSM) Retreat, New Haven, CT, USA, June 7, 2023</span></span>
+            <span class="award-year">2023</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Are We There Yet? Evaluating the Evidence for Neuroimaging-based Biotypes of Psychiatric Vulnerability in the Acute Aftermath of Trauma</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">The 6th Annual Yale Postdoctoral Association (YPA) Symposium, New Haven, CT, USA, May 25, 2023</span></span>
+            <span class="award-year">2023</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Are We There Yet? Evaluating the Evidence for Neuroimaging-based Biotypes of Psychiatric Vulnerability in the Acute Aftermath of Trauma</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Anxiety &amp; Depression Association of America (ADAA) Annual Scientific Conference, Washington DC, USA, April 13-16, 2023</span></span>
+            <span class="award-year">2023</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Longitudinal Volumetric Evaluation of Hippocampus and Amygdala Subregions in Recent Trauma Survivors</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">The 30th Israel Society for Neuroscience (ISFN) Annual Meeting, Eilat, Israel, December 4-6, 2022</span></span>
+            <span class="award-year">2022</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Nano-symposium Lecture</span> &middot; <strong>Are We There Yet? Evaluating the Evidence for Neuroimaging-based Biotypes of Psychiatric Vulnerability in the Acute Aftermath of Trauma</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">The Society for Neuroscience (SFN) Scientific Conference, San Diego, CA, USA, November 12-16, 2022</span></span>
+            <span class="award-year">2022</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Symposium Lecture</span> &middot; <strong>Are We There Yet? Evaluating the Evidence for Neuroimaging-based Biotypes of Psychiatric Vulnerability in the Acute Aftermath of Trauma</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">ISTSS 38th Annual Meeting, Atlanta, GA, USA, November 9-12, 2022</span></span>
+            <span class="award-year">2022</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Longitudinal Evaluation of Hippocampal Volume in Recent Trauma Survivors</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Anxiety &amp; Depression Association of America (ADAA) Annual Scientific Conference, Denver, Colorado, USA, March 17-20, 2022</span></span>
+            <span class="award-year">2022</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Resting-state Functional Connectivity Is Associated with Dissociative Symptoms in Recent Trauma Survivors</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">ADAA Annual Scientific Conference, Denver, Colorado, USA, March 17-20, 2022</span></span>
+            <span class="award-year">2022</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Longitudinal Evaluation of Hippocampal Volume in Recent Trauma Survivors</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">The Society of Biological Psychiatry (SOBP) 77th Annual Conference, New Orleans, LA, April 28-30, 2022</span></span>
+            <span class="award-year">2022</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Amygdala-Hippocampus Coupling Encodes Aversive Prediction Error</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">SOBP 77th Annual Conference, New Orleans, LA, April 28-30, 2022</span></span>
+            <span class="award-year">2022</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Neural Activation During Emotion Modulation Predicts Change in PTSD Symptoms Severity in Recent Trauma Survivors</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">SOBP 77th Annual Conference, New Orleans, LA, April 28-30, 2022</span></span>
+            <span class="award-year">2022</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Oral Presentation</span> &middot; <strong>Longitudinal Volumetric Evaluation of Hippocampal and Amygdala Subregions in Recent Trauma Survivors</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">The 5th Annual Yale Postdoctoral Association (YPA) Symposium, New Haven, CT, USA, May 19, 2022</span></span>
+            <span class="award-year">2022</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Ketamine-Induced Dissociation Does Not Increase Fronto-Limbic Functional Connectivity in Individuals with Posttraumatic Stress Disorder</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Salzburg Mind-Brain Annual Meeting (SAMBA) 2022, Salzburg, Austria, June 14-15, 2022</span></span>
+            <span class="award-year">2022</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Symposium Lecture</span> &middot; <strong>Neurobehavioral Mechanisms Underlying Positive and Negative Valence Systems in PTSD Development</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">ISFN 29th Annual Meeting (Virtual), February 1-2, 2021</span></span>
+            <span class="award-year">2021</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Resting-State Functional Connectivity Predicts Posttraumatic Stress Disorder Symptoms in Recent Trauma Survivors</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">SFN 50th Annual Conference (Virtual), November 8-11, 2021</span></span>
+            <span class="award-year">2021</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Oral &amp; Poster Presentation</span> &middot; <strong>Neuroanatomical Risk Factors for PTSD in Recent Trauma Survivors</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">4th HBP Student Conference on Interdisciplinary Brain Research, Pisa, Italy, January 21-22, 2020</span></span>
+            <span class="award-year">2020</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Spotlight &amp; Poster Presentation</span> &middot; <strong>Multi-Domain Potential Biomarkers for PTSD Severity in Recent Trauma Survivors</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Batsheva de Rothschild Workshop on Computational Psychiatry, Geha Mental Health Center, January 29-30, 2020</span></span>
+            <span class="award-year">2020</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Neuroanatomical Risk Factors for PTSD in Recent Trauma Survivors</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">CogNeuro2020: Unfolding the Human Brain, Tel-Aviv University, January 27-28, 2020</span></span>
+            <span class="award-year">2020</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Neuroanatomical Risk Factors for Post-Traumatic Stress Disorder (PTSD) in Recent Trauma Survivors</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">SOBP 75th Annual Conference (Virtual), April 30 – May 2, 2020</span></span>
+            <span class="award-year">2020</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Symposium Lecture</span> &middot; <strong>Hippocampal-Amygdala Resting State Functional Connectivity Serves as Resilience Factor for Short- and Long-Term Stress Exposure , as part of the symposium Stress Recovery as a Resilience Factor in Psychopathology</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">SOBP 75th Annual Conference (Virtual), April 30 – May 2, 2020</span></span>
+            <span class="award-year">2020</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Cognitive Flexibility Predicts PTSD Symptoms: Observational and Interventional Studies</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">3rd Sagol School of Neuroscience Retreat, Maale Ha’chamisha, February 26-27, 2019</span></span>
+            <span class="award-year">2019</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Objective Neurocognitive Measures Guides Classification of Recent Trauma Survivors</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">3rd HBP Student Conference on Interdisciplinary Brain Research, Ghent, Belgium, February 6-7, 2019</span></span>
+            <span class="award-year">2019</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Symposium Lecture</span> &middot; <strong>Cognitive Flexibility Predicts PTSD Symptoms</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">The 23rd Annual Meeting of the ISBP, Kibbutz Kfar Blum, March 12-14, 2019</span></span>
+            <span class="award-year">2019</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Neural Activation during Emotion Modulation Associated with Early PTSD Symptoms Severity</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">SOBP 74th Annual Conference, Chicago, Illinois, USA, May 16-18, 2019</span></span>
+            <span class="award-year">2019</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Resting-State Functional Connectivity Predicts Change in PTSD Symptoms</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">SFN 49th Annual Conference, Chicago, Illinois, USA, October 19-23, 2019</span></span>
+            <span class="award-year">2019</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>A Multi-Domain Objective Classification of Recent Post Traumatic Stress Disorder</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">SFN 49th Annual Conference, Chicago, Illinois, USA, October 19-23, 2019</span></span>
+            <span class="award-year">2019</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Oral &amp; Poster Presentation</span> &middot; <strong>Cognitive Flexibility Predicts PTSD Symptoms</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">HBP Workshop on Modern Trends in Cognitive Architectures and Systems, Glasgow, United Kingdom, December 11-13, 2019</span></span>
+            <span class="award-year">2019</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Short Lecture</span> &middot; <strong>Objective Neural Measurements Improve Classification of Recent Trauma Survivors</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">The 22nd Annual Meeting of the Israel Society of Biological Psychiatry, Pastoral Hotel, Kibbutz Kfar Blum, March 6-8, 2018</span></span>
+            <span class="award-year">2018</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Objective Neural Measurements Guides Novel Classification of Recent Trauma Survivors</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Organization for Human Brain Mapping (OHBM), Suntec International Convention and Exhibition Centre, Singapore, June 17-21, 2018</span></span>
+            <span class="award-year">2018</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Neurobehavioral Indices Guides Novel Classification of Recent Trauma Survivors</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Human Brain Project (HBP) Open Day and Summit, MECC Exhibition Center, Maastricht, Netherlands, October 15-18, 2018</span></span>
+            <span class="award-year">2018</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Oral Presentation</span> &middot; <strong>Cognitive Flexibility Predicts PTSD Symptoms</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">ISTSS 34th Annual Meeting, Washington DC, USA, November 8-10, 2018</span></span>
+            <span class="award-year">2018</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Cognitive Flexibility Predicts Emerging PTSD Symptoms and Improves Early Intervention’s Efficacy</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">American College of Neuropsychopharmacology (ACNP), Florida, USA, December 9-13, 2018</span></span>
+            <span class="award-year">2018</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Transcranial electrical stimulation targeting vmPFC leads to increased acceptance rates in the anger-infused Ultimatum Game</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">NYC Neuromodulation, New York, NY, USA, January 12-14, 2017</span></span>
+            <span class="award-year">2017</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Transcranial electrical stimulation targeting vmPFC leads to increased acceptance rates in the anger-infused Ultimatum Game</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Cognitive Improvement: Approaches, Mechanisms &amp; Applications, Bar-Ilan University, May 21-24, 2017</span></span>
+            <span class="award-year">2017</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Electrical Stimulation of the Medial Prefrontal Cortex to Regulate Induced Anger</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">OHBM, Vancouver Convention Centre, British Columbia, Canada, June 25-29, 2017</span></span>
+            <span class="award-year">2017</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Electrical Stimulation of the Medial Prefrontal Cortex to Regulate Induced Anger</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">“Research for Tomorrow”, Tel-Aviv Sourasky Medical Center (Ichilov), November 20-21, 2017</span></span>
+            <span class="award-year">2017</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Transcranial electrical stimulation targeting vmPFC leads to increased acceptance rates in the anger-infused Ultimatum Game</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Current Advances in Brain Stimulation and Neurofeedback, Tel-Aviv University, November 9, 2016</span></span>
+            <span class="award-year">2016</span>
+          </div>
+          <div class="award-item talk-extra">
+            <span class="award-name"><span style="color:var(--accent);font-weight:600;">Poster Presentation</span> &middot; <strong>Self-modulation of deep brain activity: Novel Neurofeedback treatment for affective instability in Premenstrual Dysphoric Disorder (PMDD)</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">“Talk 2 UR Brain” – Advances in Neurofeedback: Research and Practice, Tel-Aviv University, November 22, 2015</span></span>
+            <span class="award-year">2015</span>
+          </div>
+          <button class="show-more-btn" style="margin-top:1rem;" onclick="document.getElementById('confTalks').classList.toggle('talks-collapsed'); this.textContent = this.textContent === 'Show All 49 Conference Presentations' ? 'Show Less' : 'Show All 49 Conference Presentations'">Show All 49 Conference Presentations</button>
+        </div>
+      </div>
+
+      <div style="text-align:center; margin-top:2rem;">
+        <a href="pdfs/Ziv-Ben-Zion-CV.pdf" target="_blank" class="show-more-btn" style="text-decoration:none; display:inline-block;"><i class="ri-file-user-line"></i> Download Full CV (PDF)</a>
+      </div>
     </div>
   </section>
 
